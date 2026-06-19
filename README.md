@@ -30,3 +30,10 @@ A simple Python command-line app that helps track daily discipline through codin
 
 ```bash
 python main.py
+
+## Project Status
+
+This is one of my early Python command-line projects.  
+It was built to practice Python fundamentals like input handling, loops, lists, conditionals, and basic calculations.
+
+A future version may include file storage, charts, and a Streamlit dashboard.

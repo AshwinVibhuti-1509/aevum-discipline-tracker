@@ -1,5 +1,7 @@
 # AEVUM
 
+![Project illustration](docs/media/banner.svg)
+
 **A small Python CLI for recording study and coding sessions.**
 
 Python · Terminal · Learning project
